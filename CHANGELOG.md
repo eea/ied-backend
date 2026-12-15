@@ -1,6 +1,27 @@
 # Changelog
 
 
+## [6.1.6-3](https://github.com/eea/ied-backend/releases/tag/6.1.6-3) - 2026-12-15T14:36:01Z
+
+### Plone
+
+#### Upgrade [eeacms/plone-backend](https://github.com/eea/plone-backend): 6.1.6-2 ~ 6.1.6-3 
+
+##### eeacms/plone-backend:[6.1.6-3](https://github.com/eea/plone-backend/releases/tag/6.1.6-3)
+###### Internal
+
+- ci(jenkins): build, test and push plone-backend image to Docker Hub from Jenkins
+
+On master push eeacms/plone-backend:latest, on tag builds push the git tag,
+only after the tests pass. - [valentinab25 - [`627f99c`](https://github.com/eea/plone-backend/commit/627f99c9670813c5c7da9e77f9cd34de414d2a02)]
+
+### Internal
+
+- ci(jenkins): build, test and push ied-backend image to Docker Hub from Jenkins
+
+On master push eeacms/ied-backend:latest, on tag builds push the git tag,
+only after the tests pass. - [valentinab25 -  [`3221f68`](https://github.com/eea/ied-backend/commit/3221f68c42222be3de4fc9f4a125ef810427f824)]
+
 ## [6.1.6-2](https://github.com/eea/ied-backend/releases/tag/6.1.6-2) - 2026-11-12T00:34:09Z
 
 ### Plone
