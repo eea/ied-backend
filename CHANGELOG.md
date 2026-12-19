@@ -1,6 +1,23 @@
 # Changelog
 
 
+## [6.1.7-6](https://github.com/eea/ied-backend/releases/tag/6.1.7-6) - 2026-12-19T00:44:18Z
+
+### Dependency updates
+
+#### Removed packages
+
+##### [Products.CMFEditions](https://pypi.org/project/Products.CMFEditions/#changelog): 4.0.2
+
+### Internal
+
+- fix: Drop the old Products.CMFEditions pin
+
+The version now comes from the plone-backend base image, like the
+other Plone packages. The pin was copied from another backend and
+nothing here needs it. - [Razvan Miu -  [`738e145`](https://github.com/eea/ied-backend/commit/738e145f05c8fc432cac9cf695a0269799c33860)]
+- ci: pin betterleaks to 1.5.0 (2.x rejects --report-format) - [Dobricean Ioan Dorian -  [`2111346`](https://github.com/eea/ied-backend/commit/2111346b1d505ea2fd2b7a9ac3d3c63cbe49fa59)]
+
 ## [6.1.7-4](https://github.com/eea/ied-backend/releases/tag/6.1.7-4) - 2026-12-18T00:43:20Z
 
 ### Dependency updates
