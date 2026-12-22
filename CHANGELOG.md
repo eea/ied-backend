@@ -1,6 +1,15 @@
 # Changelog
 
 
+## [6.1.7-7](https://github.com/eea/ied-backend/releases/tag/6.1.7-7) - 2026-12-22T18:53:27Z
+
+### Internal
+
+- chore: build and push amd64+arm64 images from Jenkins on one agent
+
+One docker agent for the whole job, no Rancher 1 upgrade stage, and the
+devel image (when DEVEL_IMAGE is set) pushed multi-arch as :latest. - [valentinab25 -  [`33c53ef`](https://github.com/eea/ied-backend/commit/33c53ef957374e8cf194174745d0cedf0e411720)]
+
 ## [6.1.7-6](https://github.com/eea/ied-backend/releases/tag/6.1.7-6) - 2026-12-19T00:44:18Z
 
 ### Dependency updates
