@@ -12,4 +12,4 @@ mo-parsing==8.366.23085
 XlsxWriter==3.0.9
 plone.autoinclude==2.0.0
 collective.regenv==1.0.0
-pas.plugins.eea==1.7
+pas.plugins.eea==1.8
