@@ -1,6 +1,22 @@
 # Changelog
 
 
+## [6.1.7-10](https://github.com/eea/ied-backend/releases/tag/6.1.7-10) - 2026-12-25T01:25:25Z
+
+### Plone
+
+#### Upgrade [eeacms/plone-backend](https://github.com/eea/plone-backend): 6.1.7-5 ~ 6.1.7-6 
+
+##### eeacms/plone-backend:[6.1.7-6](https://github.com/eea/plone-backend/releases/tag/6.1.7-6)
+###### Dependency updates
+
+###### [pas.plugins.eea](https://pypi.org/project/pas.plugins.eea/#changelog): 1.7 ~ 1.8
+
+### Dependency updates
+
+##### [pas.plugins.eea](https://pypi.org/project/pas.plugins.eea/#changelog): 1.7 ~ 1.8
+
+
 ## [6.1.7-9](https://github.com/eea/ied-backend/releases/tag/6.1.7-9) - 2026-12-23T19:35:22Z
 
 ### Plone
